@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI-Aware NSF CAREER Workshop | University of Mississippi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar" aria-label="Main navigation">
+      <a class="brand" href="#top">UM NSF CAREER AI Workshop</a>
+      <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation">☰</button>
+      <div id="navLinks" class="nav-links">
+        <a href="#agenda">Agenda</a>
+        <a href="#trends">Trends</a>
+        <a href="#activities">Activities</a>
+        <a href="#prompts">Copilot Prompts</a>
+        <a href="#broader-impacts">Broader Impacts</a>
+        <a href="#takeaways">Takeaways</a>
+      </div>
+    </nav>
+    <section id="top" class="hero-grid">
+      <div>
+        <p class="eyebrow">University of Mississippi · NSF CAREER Applicants</p>
+        <h1>Writing a CAREER proposal in the AI era</h1>
+        <p class="lede">A hands-on workshop site for using Microsoft Copilot and other AI tools responsibly to sharpen NSF CAREER narratives, stress-test broader impacts, and preserve the human judgment that reviewers expect.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#activities">Start the workshop</a>
+          <a class="button secondary" href="#prompts">Open prompt library</a>
+        </div>
+      </div>
+      <aside class="callout-card">
+        <h2>Core norm</h2>
+        <p>AI can help applicants see, revise, organize, and challenge a proposal. It cannot supply the scientific vision, institutional fit, intellectual ownership, or credible commitments that make a CAREER proposal persuasive.</p>
+        <button class="small-button" data-copy="AI can help me revise, question, and clarify my CAREER proposal, but I remain responsible for the accuracy, authenticity, originality, and strategic judgment of the final submission.">Copy workshop norm</button>
+      </aside>
+    </section>
+  </header>
+
+  <main>
+    <section id="agenda" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Workshop design</p>
+        <h2>A 2.5-hour interactive flow</h2>
+        <p>This agenda assumes participants bring a one-page concept summary, a draft project summary, or a rough CAREER idea. It can compress to 90 minutes by using only Activities 1, 3, and 5.</p>
+      </div>
+      <div class="timeline">
+        <article><span>00:00</span><h3>Opening: What changed?</h3><p>Frame AI as a drafting, review, and sensemaking tool—not a substitute PI.</p></article>
+        <article><span>00:20</span><h3>NSF expectations and risk</h3><p>Discuss integrity, confidentiality, reviewer restrictions, current priority language, and responsible disclosure.</p></article>
+        <article><span>00:45</span><h3>CAREER architecture</h3><p>Map the proposal’s research vision, education plan, integration logic, broader impacts, and reviewer burden.</p></article>
+        <article><span>01:15</span><h3>Copilot review labs</h3><p>Use structured prompts to identify unclear claims, hidden assumptions, weak transitions, and broader impact gaps.</p></article>
+        <article><span>02:00</span><h3>AI-era broader impacts</h3><p>Design education/outreach plans that respond to AI’s social and academic consequences without chasing hype.</p></article>
+        <article><span>02:25</span><h3>Commitment plan</h3><p>Leave with a next-action checklist, disclosure note, prompt log, and revision targets.</p></article>
+      </div>
+    </section>
+
+    <section id="trends" class="section alt">
+      <div class="section-heading">
+        <p class="eyebrow">Current funding climate</p>
+        <h2>Trends CAREER applicants should account for</h2>
+      </div>
+      <div class="trend-grid">
+        <article class="trend-card">
+          <h3>1. AI use is allowed, but responsibility stays with the PI</h3>
+          <p>NSF has warned proposers that they are responsible for the accuracy and authenticity of submitted proposal content, including content developed with assistance from generative AI tools.</p>
+          <p class="workshop-move"><strong>Workshop move:</strong> Participants build an “AI use boundary statement” and a private prompt log.</p>
+        </article>
+        <article class="trend-card">
+          <h3>2. Confidentiality is stricter for reviewers than for applicants</h3>
+          <p>NSF’s guidance prohibits reviewers from uploading proposal content, review information, or related records into non-approved generative AI tools. This matters because applicants should not assume reviewers can or will use AI to decode unclear prose.</p>
+          <p class="workshop-move"><strong>Workshop move:</strong> Participants revise so a tired human panelist can understand the project without machine assistance.</p>
+        </article>
+        <article class="trend-card">
+          <h3>3. Broader impacts are still reviewed, but wording and access matter</h3>
+          <p>NSF continues to review using Intellectual Merit and Broader Impacts. Recent NSF priority language emphasizes opportunities for all Americans everywhere and cautions against outreach or recruitment that directly or indirectly excludes people based on protected characteristics.</p>
+          <p class="workshop-move"><strong>Workshop move:</strong> Participants convert broadening participation ideas into open, well-rationalized, assessable, legally aware plans.</p>
+        </article>
+        <article class="trend-card">
+          <h3>4. Reviewers reward integration, not add-ons</h3>
+          <p>CAREER asks for a foundation for a lifetime of leadership in integrating education and research. Education plans should feel integral to the research identity, not decorative outreach.</p>
+          <p class="workshop-move"><strong>Workshop move:</strong> Participants draft a one-sentence “integration thesis.”</p>
+        </article>
+        <article class="trend-card">
+          <h3>5. AI detection is a weak governance strategy</h3>
+          <p>Detection tools are uneven and can distract from better questions: Is the proposal accurate? Is the voice authentic? Are claims supported? Does the PI own the commitments?</p>
+          <p class="workshop-move"><strong>Workshop move:</strong> Participants learn to identify “AI tells” as revision signals, not as accusations.</p>
+        </article>
+        <article class="trend-card">
+          <h3>6. AI itself can become a broader impacts context</h3>
+          <p>Even non-AI research can address AI-era needs: public understanding, workforce preparation, data literacy, trustworthy tools, disciplinary judgment, access to scientific knowledge, and responsible automation.</p>
+          <p class="workshop-move"><strong>Workshop move:</strong> Participants design one AI-era education or outreach extension that fits their project.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="activities" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Deep-dive activities</p>
+        <h2>Facilitation-ready workshop labs</h2>
+      </div>
+      <div class="activity-list">
+        <article class="activity">
+          <div class="activity-meta"><span>25 min</span><span>Solo → Pair</span></div>
+          <h3>Activity 1: CAREER proposal x-ray</h3>
+          <p><strong>Goal:</strong> Identify whether the current idea reads like a CAREER project or like a regular research proposal with outreach attached.</p>
+          <ol>
+            <li>Paste a one-page concept summary into Copilot.</li>
+            <li>Ask Copilot to extract the research vision, education plan, integration logic, beneficiaries, assessment plan, and missing assumptions.</li>
+            <li>Pair up and compare Copilot’s reading with your intended reading.</li>
+          </ol>
+          <button class="small-button" data-prompt-id="xray">Load prompt</button>
+        </article>
+        <article class="activity">
+          <div class="activity-meta"><span>30 min</span><span>Small group</span></div>
+          <h3>Activity 2: Reviewer burden audit</h3>
+          <p><strong>Goal:</strong> Find places where the narrative asks reviewers to infer too much.</p>
+          <ol>
+            <li>Choose 2–3 pages of a draft.</li>
+            <li>Have Copilot mark sentences that require field-specific insider knowledge, unsupported leaps, vague novelty claims, or unclear methods.</li>
+            <li>Revise one paragraph to reduce cognitive load.</li>
+          </ol>
+          <button class="small-button" data-prompt-id="burden">Load prompt</button>
+        </article>
+        <article class="activity">
+          <div class="activity-meta"><span>25 min</span><span>Solo</span></div>
+          <h3>Activity 3: The “so what, why me, why now” triangle</h3>
+          <p><strong>Goal:</strong> Strengthen the proposal’s strategic rationale.</p>
+          <ol>
+            <li>Draft three claims: why the problem matters, why you are positioned to solve it, and why the timing is right.</li>
+            <li>Ask Copilot to identify which claim is least persuasive to a non-specialist NSF panelist.</li>
+            <li>Rewrite the weakest claim using evidence, specificity, and humility.</li>
+          </ol>
+          <button class="small-button" data-prompt-id="triangle">Load prompt</button>
+        </article>
+        <article class="activity">
+          <div class="activity-meta"><span>35 min</span><span>Team</span></div>
+          <h3>Activity 4: AI-era broader impacts design studio</h3>
+          <p><strong>Goal:</strong> Create a broader impacts plan that responds to real AI-era needs while remaining project-specific and assessable.</p>
+          <ol>
+            <li>Pick one audience: undergraduates, graduate students, K–12 teachers, public audiences, industry partners, rural communities, or discipline-specific practitioners.</li>
+            <li>Define the AI-era challenge they face.</li>
+            <li>Design a concrete activity, partner, deliverable, assessment method, and sustainability plan.</li>
+          </ol>
+          <button class="small-button" data-prompt-id="biStudio">Load prompt</button>
+        </article>
+        <article class="activity">
+          <div class="activity-meta"><span>20 min</span><span>Solo</span></div>
+          <h3>Activity 5: AI text tell detox</h3>
+          <p><strong>Goal:</strong> Remove prose patterns that make a proposal feel generic, inflated, or unowned.</p>
+          <ol>
+            <li>Paste a generated or heavily AI-revised paragraph.</li>
+            <li>Ask Copilot to identify generic phrasing, overbalanced structure, abstract nouns, inflated certainty, and claims without evidence.</li>
+            <li>Rewrite using concrete research details, PI voice, and testable commitments.</li>
+          </ol>
+          <button class="small-button" data-prompt-id="detox">Load prompt</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="prompt-workbench" class="section alt compact">
+      <div class="section-heading">
+        <p class="eyebrow">Live workbench</p>
+        <h2>Prompt + reflection scratchpad</h2>
+        <p>Use this during the workshop. Notes save locally in the browser.</p>
+      </div>
+      <div class="workbench">
+        <div>
+          <label for="activePrompt">Selected Copilot prompt</label>
+          <textarea id="activePrompt" rows="12" spellcheck="true"></textarea>
+          <div class="row-actions">
+            <button id="copyActive" class="button primary">Copy selected prompt</button>
+            <button id="clearPrompt" class="button secondary">Clear</button>
+          </div>
+        </div>
+        <div>
+          <label for="reflectionNotes">My reflection notes</label>
+          <textarea id="reflectionNotes" rows="12" placeholder="What did Copilot notice that I agree with? What did it miss? What revision will I make next?"></textarea>
+          <div class="row-actions">
+            <button id="saveNotes" class="button primary">Save notes</button>
+            <button id="downloadNotes" class="button secondary">Download notes</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="prompts" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Microsoft Copilot prompt library</p>
+        <h2>CAREER-specific prompts applicants can use</h2>
+        <p>These prompts are written for Microsoft Copilot in a university environment. Avoid pasting confidential, proprietary, unpublished, controlled, or collaborator-owned material unless your institutional data rules and Copilot configuration permit it.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Prompt filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="review">Review</button>
+        <button class="filter" data-filter="revision">Revision</button>
+        <button class="filter" data-filter="broader">Broader impacts</button>
+        <button class="filter" data-filter="ethics">Responsible use</button>
+      </div>
+      <div id="promptCards" class="prompt-grid"></div>
+    </section>
+
+    <section id="broader-impacts" class="section alt">
+      <div class="section-heading">
+        <p class="eyebrow">Broader impacts in the AI era</p>
+        <h2>From vague outreach to credible public value</h2>
+      </div>
+      <div class="bi-layout">
+        <article class="callout-card light">
+          <h3>AI-era opportunity areas</h3>
+          <ul class="checklist">
+            <li>Disciplinary AI literacy for students or professionals</li>
+            <li>Public understanding of automated scientific claims</li>
+            <li>Human judgment, uncertainty, and evidence evaluation</li>
+            <li>Responsible data use and privacy-aware research practices</li>
+            <li>Workforce preparation for AI-mediated tools and workflows</li>
+            <li>Accessible explanations, demos, datasets, simulations, or curricula</li>
+            <li>Rural, regional, or community partnerships open to broad participation</li>
+          </ul>
+        </article>
+        <article class="builder">
+          <h3>Broader impacts builder</h3>
+          <label>Audience <input id="biAudience" placeholder="e.g., first-year engineering students" /></label>
+          <label>AI-era challenge <input id="biChallenge" placeholder="e.g., evaluating AI-generated technical claims" /></label>
+          <label>Activity <input id="biActivity" placeholder="e.g., short module + lab exercise" /></label>
+          <label>Partner or setting <input id="biPartner" placeholder="e.g., UM writing center, local high school, REU program" /></label>
+          <label>Assessment <input id="biAssess" placeholder="e.g., pre/post rubric, artifact review, follow-up survey" /></label>
+          <button id="buildBI" class="button primary">Generate draft plan</button>
+          <textarea id="biOutput" rows="9" placeholder="Your draft broader impacts plan will appear here."></textarea>
+        </article>
+      </div>
+    </section>
+
+    <section id="exemplars" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Exemplars</p>
+        <h2>Before / after moves</h2>
+      </div>
+      <div class="examples">
+        <article>
+          <h3>Generic AI-ish claim</h3>
+          <blockquote>This transformative project will leverage innovative interdisciplinary approaches to advance knowledge and create meaningful educational opportunities for diverse stakeholders.</blockquote>
+          <h4>Stronger CAREER move</h4>
+          <p>This project will test whether [specific mechanism] explains [specific phenomenon] in [defined context]. The education plan extends that research by training students to evaluate model-generated explanations against experimental evidence, using a three-part module embedded in [course/program] and assessed through a rubric comparing prediction, evidence, and uncertainty.</p>
+        </article>
+        <article>
+          <h3>Weak broader impacts add-on</h3>
+          <blockquote>The PI will give public talks and mentor students, increasing awareness of STEM.</blockquote>
+          <h4>Stronger CAREER move</h4>
+          <p>The PI will partner with [unit/organization] to develop an annual workshop where students use accessible datasets from the research project to practice evaluating AI-assisted scientific summaries. Success will be assessed through revised student explanations, participation data, and partner feedback, and materials will be published for reuse.</p>
+        </article>
+        <article>
+          <h3>Risky AI use statement</h3>
+          <blockquote>AI was used to help write the proposal.</blockquote>
+          <h4>Stronger internal documentation</h4>
+          <p>AI tools were used for brainstorming, outlining, copyediting, and critique of non-confidential draft text. The PI reviewed all outputs, verified all factual claims and citations, made all final intellectual decisions, and did not use AI to invent preliminary data, results, collaborators, commitments, or unsupported claims.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="takeaways" class="section alt">
+      <div class="section-heading">
+        <p class="eyebrow">Leave with this</p>
+        <h2>Applicant checklist</h2>
+      </div>
+      <div class="checklist-card">
+        <label><input type="checkbox" /> I can state my CAREER integration thesis in one sentence.</label>
+        <label><input type="checkbox" /> My education plan grows naturally from my research, teaching context, and long-term identity.</label>
+        <label><input type="checkbox" /> My broader impacts plan names a specific audience, activity, partner, assessment mechanism, and sustainability path.</label>
+        <label><input type="checkbox" /> I have checked the proposal for hallucinated citations, inflated claims, generic prose, and unsupported novelty language.</label>
+        <label><input type="checkbox" /> I have not pasted confidential or sensitive proposal material into tools unless permitted by institutional policy and tool configuration.</label>
+        <label><input type="checkbox" /> I have documented how AI supported my process and preserved my authorship, accuracy, and judgment.</label>
+      </div>
+    </section>
+
+    <section id="sources" class="section sources">
+      <div class="section-heading">
+        <p class="eyebrow">Source base</p>
+        <h2>Key public sources used</h2>
+      </div>
+      <ul>
+        <li><a href="https://www.nsf.gov/news/notice-to-the-research-community-on-ai">NSF notice on generative AI in the merit review process</a></li>
+        <li><a href="https://www.nsf.gov/funding/learn/broader-impacts">NSF broader impacts guidance</a></li>
+        <li><a href="https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program/nsf22-586/solicitation">NSF CAREER solicitation</a></li>
+        <li><a href="https://www.nsf.gov/updates-on-priorities">NSF updates on priorities</a></li>
+        <li><a href="https://www.nsf.gov/policies/pappg">NSF Proposal & Award Policies & Procedures Guide page</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed for University of Mississippi NSF CAREER applicants. Host on GitHub Pages by uploading these files to a repository and enabling Pages from the main branch.</p>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
